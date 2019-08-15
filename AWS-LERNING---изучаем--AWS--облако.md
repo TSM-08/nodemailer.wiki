@@ -13,6 +13,20 @@ https://partnercentral.awspartner.com/SiteLogin
 ### [AWS Quick Start](https://aws.amazon.com/getting-started/?nc2=h_ql_le)
 Это только нашел -  курс для быстрой разработки
 
+Вот эти курсы очень полезные. Они дают общее представление о "кирпичиках" амазона. После них ты хотя бы ориентируешся номральнов терминологии
+From <https://aws.amazon.com/getting-started/> 
+[AWS Cloud Practitioner Essentials](https://www.aws.training/learningobject/curriculum?id=16357)
+[AWS Machine Learning Services Overview](https://www.aws.training/learningobject/video?id=16207)
+[AWS Shared Responsibility Model](https://www.aws.training/learningobject/video?id=16488)
+[AWS Compute Services Overview](https://www.aws.training/learningobject/video?id=16203)
+[Introduction to Amazon EC2](https://www.aws.training/learningobject/video?id=16382)
+[Authentication and Authorization with AWS IAM](https://www.aws.training/learningobject/video?id=16484)
+[AWS Database Services Overview](https://www.aws.training/learningobject/video?id=16205)
+[AWS Analytics Services Overview](https://www.aws.training/learningobject/video?id=16202)
+[AWS Application Services Overview](https://www.aws.training/learningobject/video?id=16206)
+[AWS Developer Tools Services Overview](https://www.aws.training/learningobject/video?id=16204)
+
+
 ### Тут курсы, которые я проходил. Но, судя по всему их переименовали. Потому что поменялся дизайн сайта. Поэтому привожу только названия.
     AWS Technical Professional (3.5 hrs) 
     AWS Total Cost of Ownership and Cloud Economics (3 hrs) 
@@ -24,3 +38,5 @@ https://partnercentral.awspartner.com/SiteLogin
 Тут перечень курсов для разных категорий:
 *Архитектор*
 *Девелопер*
+
+
