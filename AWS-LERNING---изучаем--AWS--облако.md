@@ -16,15 +16,25 @@ https://partnercentral.awspartner.com/SiteLogin
 Вот эти курсы очень полезные. Они дают общее представление о "кирпичиках" амазона. После них ты хотя бы ориентируешся номральнов терминологии
 From <https://aws.amazon.com/getting-started/> 
 [AWS Cloud Practitioner Essentials](https://www.aws.training/learningobject/curriculum?id=16357)
+
 [AWS Machine Learning Services Overview](https://www.aws.training/learningobject/video?id=16207)
+
 [AWS Shared Responsibility Model](https://www.aws.training/learningobject/video?id=16488)
+
 [AWS Compute Services Overview](https://www.aws.training/learningobject/video?id=16203)
+
 [Introduction to Amazon EC2](https://www.aws.training/learningobject/video?id=16382)
+
 [Authentication and Authorization with AWS IAM](https://www.aws.training/learningobject/video?id=16484)
+
 [AWS Database Services Overview](https://www.aws.training/learningobject/video?id=16205)
+
 [AWS Analytics Services Overview](https://www.aws.training/learningobject/video?id=16202)
+
 [AWS Application Services Overview](https://www.aws.training/learningobject/video?id=16206)
+
 [AWS Developer Tools Services Overview](https://www.aws.training/learningobject/video?id=16204)
+
 
 
 ### Тут курсы, которые я проходил. Но, судя по всему их переименовали. Потому что поменялся дизайн сайта. Поэтому привожу только названия.
